@@ -1,0 +1,31 @@
+{
+  "name": "voxa-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Voxa - Human-Coached English & Career Accelerator for Arabic Speakers",
+  "workspaces": [
+    "mobile",
+    "shared"
+  ],
+  "scripts": {
+    "mobile": "cd mobile && npm start",
+    "mobile:android": "cd mobile && npm run android",
+    "mobile:ios": "cd mobile && npm run ios",
+    "backend": "cd backend && uvicorn app.main:app --reload",
+    "backend:prod": "cd backend && uvicorn app.main:app --host 0.0.0.0 --port 8000",
+    "db:migrate": "cd backend && alembic upgrade head",
+    "db:generate": "cd backend && alembic revision --autogenerate -m",
+    "lint": "npm run lint:mobile && npm run lint:backend",
+    "lint:mobile": "cd mobile && npm run lint",
+    "lint:backend": "cd backend && ruff check .",
+    "test": "npm run test:mobile && npm run test:backend",
+    "test:mobile": "cd mobile && npm test",
+    "test:backend": "cd backend && pytest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/voxa-app/voxa.git"
+  },
+  "author": "Voxa Team",
+  "license": "UNLICENSED"
+}

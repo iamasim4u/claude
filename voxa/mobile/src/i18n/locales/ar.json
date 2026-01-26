@@ -1,0 +1,281 @@
+{
+  "common": {
+    "continue": "متابعة",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "done": "تم",
+    "next": "التالي",
+    "previous": "السابق",
+    "back": "رجوع",
+    "loading": "جارٍ التحميل...",
+    "error": "خطأ",
+    "success": "نجاح",
+    "retry": "إعادة المحاولة",
+    "close": "إغلاق",
+    "submit": "إرسال",
+    "search": "بحث",
+    "settings": "الإعدادات",
+    "help": "مساعدة",
+    "logout": "تسجيل الخروج"
+  },
+  "auth": {
+    "welcome": "مرحباً بك في Voxa",
+    "tagline": "صوت يُوظَّف",
+    "getStarted": "ابدأ الآن",
+    "enterEmail": "أدخل بريدك الإلكتروني",
+    "emailPlaceholder": "your@email.com",
+    "sendCode": "إرسال الرمز",
+    "enterCode": "أدخل رمز التحقق",
+    "codeSent": "أرسلنا رمزاً إلى {{email}}",
+    "verifyCode": "تحقق",
+    "resendCode": "إعادة إرسال الرمز",
+    "resendIn": "إعادة الإرسال خلال {{seconds}} ثانية",
+    "invalidCode": "رمز غير صحيح. حاول مرة أخرى.",
+    "signOut": "تسجيل الخروج",
+    "signOutConfirm": "هل أنت متأكد من تسجيل الخروج؟"
+  },
+  "onboarding": {
+    "selectLanguage": "اختر لغتك",
+    "diagnostic": {
+      "title": "تقييم سريع",
+      "subtitle": "لنرى مستواك الحالي",
+      "skip": "تخطي - أنا مبتدئ تماماً",
+      "question": "السؤال {{current}} من {{total}}"
+    },
+    "goals": {
+      "title": "ما هو هدفك؟",
+      "subtitle": "اختر كل ما ينطبق",
+      "job": "الحصول على وظيفة",
+      "workplace": "التواصل في العمل",
+      "travel": "السفر",
+      "tech": "استخدام التكنولوجيا",
+      "business": "بدء مشروع",
+      "personal": "التطور الشخصي"
+    },
+    "dailyGoal": {
+      "title": "الالتزام اليومي",
+      "subtitle": "كم من الوقت يمكنك تخصيصه؟",
+      "minutes": "{{count}} دقيقة"
+    },
+    "instructor": {
+      "title": "تعرّف على مدربك",
+      "subtitle": "مدربك يتحدث الإنجليزية. التطبيق سيساعد في الترجمة.",
+      "greeting": "مرحباً! أنا متحمس لمساعدتك في تعلم الإنجليزية."
+    },
+    "permissions": {
+      "microphone": {
+        "title": "إذن الميكروفون",
+        "description": "مطلوب لتسجيل نطقك للحصول على تعليقات"
+      },
+      "notifications": {
+        "title": "الإشعارات",
+        "description": "احصل على تذكيرات وتحديثات من مدربك"
+      },
+      "allow": "السماح",
+      "notNow": "ليس الآن"
+    }
+  },
+  "tabs": {
+    "home": "الرئيسية",
+    "learn": "تعلّم",
+    "gym": "التدريب",
+    "chat": "المحادثة",
+    "profile": "الملف"
+  },
+  "home": {
+    "greeting": {
+      "morning": "صباح الخير",
+      "afternoon": "مساء الخير",
+      "evening": "مساء الخير"
+    },
+    "streak": {
+      "title": "سلسلة الأيام",
+      "days": "{{count}} أيام"
+    },
+    "todaysPlan": {
+      "title": "خطة اليوم",
+      "start": "ابدأ خطة اليوم",
+      "completed": "أنجزت كل شيء اليوم!"
+    },
+    "activeMission": {
+      "title": "المهمة النشطة",
+      "dueIn": "متبقي {{days}} أيام",
+      "submit": "إرسال"
+    },
+    "instructor": {
+      "title": "المدرب",
+      "newMessage": "رسالة جديدة",
+      "viewChat": "عرض المحادثة"
+    },
+    "progress": {
+      "title": "تقدمك هذا الأسبوع",
+      "speaking": "المحادثة",
+      "listening": "الاستماع",
+      "vocabulary": "المفردات"
+    }
+  },
+  "learn": {
+    "title": "تعلّم",
+    "myCourses": "دوراتي",
+    "availableCourses": "الدورات المتاحة",
+    "sessions": "{{count}} جلسات",
+    "continue": "متابعة",
+    "start": "ابدأ",
+    "locked": "أكمل {{course}} أولاً",
+    "comingSoon": "قريباً"
+  },
+  "lesson": {
+    "session": "الجلسة {{current}} من {{total}}",
+    "listenAndRepeat": "استمع وكرر",
+    "yourTurn": "دورك",
+    "holdToRecord": "اضغط مع الاستمرار للتسجيل",
+    "tapToRecord": "اضغط للتسجيل",
+    "recording": "جارٍ التسجيل...",
+    "playback": "تشغيل",
+    "slow": "بطيء",
+    "tryAgain": "حاول مرة أخرى",
+    "greatJob": "عمل رائع!",
+    "keepPracticing": "استمر في التدريب!"
+  },
+  "gym": {
+    "title": "صالة النطق",
+    "soundMastery": "إتقانك للأصوات",
+    "tapToPractice": "اضغط على أي صوت للتدرب",
+    "todaysDrill": "تدريب اليوم",
+    "focus": "التركيز: أصوات {{sound}}",
+    "startDrill": "ابدأ تدريب {{minutes}} دقائق",
+    "practicesModes": "أوضاع التدريب",
+    "minimalPairs": "الأزواج الدنيا",
+    "shadowing": "المحاكاة",
+    "readingAloud": "القراءة بصوت عالٍ",
+    "weeklyExam": "الاختبار الأسبوعي",
+    "examAvailable": "اختبر تقدمك هذا الأسبوع",
+    "examDate": "متاح: {{day}}"
+  },
+  "phonemes": {
+    "needsWork": "يحتاج عمل",
+    "improving": "يتحسن",
+    "mastered": "متقن",
+    "consonants": "الحروف الساكنة",
+    "vowels": "حروف العلة"
+  },
+  "pronunciation": {
+    "feedback": {
+      "excellent": "ممتاز!",
+      "good": "عمل جيد!",
+      "tryAgain": "لنحاول مرة أخرى",
+      "tip": "نصيحة"
+    },
+    "score": "النتيجة: {{score}}%",
+    "accuracy": "الدقة",
+    "fluency": "الطلاقة"
+  },
+  "chat": {
+    "title": "المحادثة",
+    "instructor": "المدرب",
+    "officeHours": "ساعات العمل",
+    "responseTime": "الرد خلال {{hours}} ساعات",
+    "bookCall": "حجز مكالمة",
+    "online": "متصل",
+    "offline": "غير متصل",
+    "typePlaceholder": "اكتب رسالة...",
+    "voiceNote": "رسالة صوتية",
+    "sent": "تم الإرسال",
+    "delivered": "تم التوصيل",
+    "read": "تمت القراءة"
+  },
+  "booking": {
+    "title": "حجز جلسة",
+    "duration": "المدة: {{minutes}} دقيقة",
+    "selectDate": "اختر تاريخاً",
+    "availableTimes": "الأوقات المتاحة",
+    "noSlots": "لا توجد مواعيد متاحة في هذا اليوم",
+    "notes": "ماذا تريد أن تناقش؟",
+    "notesPlaceholder": "ملاحظة اختيارية للمدرب",
+    "confirm": "تأكيد الحجز",
+    "confirmed": "تم تأكيد الحجز!",
+    "joinCall": "انضم للمكالمة",
+    "cancel": "إلغاء الحجز",
+    "cancelConfirm": "هل أنت متأكد من إلغاء هذا الحجز؟"
+  },
+  "missions": {
+    "title": "المهام",
+    "active": "المهمة النشطة",
+    "completed": "المهام المكتملة",
+    "task": "المهمة",
+    "example": "مثال",
+    "due": "الموعد: متبقي {{days}} أيام",
+    "overdue": "متأخر",
+    "submitEvidence": "إرسال الدليل",
+    "submission": {
+      "text": "نص",
+      "audio": "صوت",
+      "screenshot": "لقطة شاشة",
+      "video": "فيديو"
+    },
+    "status": {
+      "pending": "في انتظار المراجعة",
+      "approved": "تمت الموافقة",
+      "needsRevision": "يحتاج تعديل",
+      "rejected": "حاول مرة أخرى"
+    }
+  },
+  "profile": {
+    "title": "الملف الشخصي",
+    "memberSince": "عضو منذ {{date}}",
+    "stats": {
+      "streak": "سلسلة الأيام",
+      "lessons": "الدروس المكتملة",
+      "missions": "المهام المكتملة"
+    },
+    "progressReport": "تقرير التقدم",
+    "currentLevel": "المستوى الحالي",
+    "toNextLevel": "{{percent}}% إلى {{level}}",
+    "viewFullReport": "عرض التقرير الكامل",
+    "menu": {
+      "downloads": "المحتوى المحمّل",
+      "achievements": "الإنجازات",
+      "history": "سجل التعلم",
+      "notifications": "إعدادات الإشعارات",
+      "language": "اللغة",
+      "help": "المساعدة والأسئلة",
+      "privacy": "سياسة الخصوصية",
+      "signOut": "تسجيل الخروج"
+    }
+  },
+  "settings": {
+    "title": "الإعدادات",
+    "account": "الحساب",
+    "preferences": "التفضيلات",
+    "notifications": {
+      "title": "الإشعارات",
+      "enabled": "تفعيل الإشعارات",
+      "reminderTime": "وقت التذكير اليومي"
+    },
+    "audio": {
+      "title": "الصوت",
+      "autoPlay": "تشغيل تلقائي للصوت",
+      "soundEffects": "المؤثرات الصوتية",
+      "playbackSpeed": "سرعة التشغيل"
+    },
+    "offline": {
+      "title": "وضع عدم الاتصال",
+      "enabled": "تفعيل وضع عدم الاتصال",
+      "downloadedContent": "المحتوى المحمّل"
+    },
+    "language": {
+      "title": "اللغة",
+      "english": "English",
+      "arabic": "العربية"
+    }
+  },
+  "errors": {
+    "network": "خطأ في الشبكة. يرجى التحقق من اتصالك.",
+    "unknown": "حدث خطأ ما. يرجى المحاولة مرة أخرى.",
+    "sessionExpired": "انتهت جلستك. يرجى تسجيل الدخول مرة أخرى.",
+    "recordingFailed": "فشل التسجيل. يرجى المحاولة مرة أخرى.",
+    "uploadFailed": "فشل الرفع. يرجى المحاولة مرة أخرى."
+  }
+}

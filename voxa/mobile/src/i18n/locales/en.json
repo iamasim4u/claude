@@ -1,0 +1,281 @@
+{
+  "common": {
+    "continue": "Continue",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "done": "Done",
+    "next": "Next",
+    "previous": "Previous",
+    "back": "Back",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "retry": "Retry",
+    "close": "Close",
+    "submit": "Submit",
+    "search": "Search",
+    "settings": "Settings",
+    "help": "Help",
+    "logout": "Sign Out"
+  },
+  "auth": {
+    "welcome": "Welcome to Voxa",
+    "tagline": "A voice that gets hired",
+    "getStarted": "Get Started",
+    "enterEmail": "Enter your email",
+    "emailPlaceholder": "your@email.com",
+    "sendCode": "Send Code",
+    "enterCode": "Enter verification code",
+    "codeSent": "We sent a code to {{email}}",
+    "verifyCode": "Verify",
+    "resendCode": "Resend Code",
+    "resendIn": "Resend in {{seconds}}s",
+    "invalidCode": "Invalid code. Please try again.",
+    "signOut": "Sign Out",
+    "signOutConfirm": "Are you sure you want to sign out?"
+  },
+  "onboarding": {
+    "selectLanguage": "Select your language",
+    "diagnostic": {
+      "title": "Quick Assessment",
+      "subtitle": "Let's see your current level",
+      "skip": "Skip - I'm a complete beginner",
+      "question": "Question {{current}} of {{total}}"
+    },
+    "goals": {
+      "title": "What's your goal?",
+      "subtitle": "Select all that apply",
+      "job": "Get a job",
+      "workplace": "Communicate at work",
+      "travel": "Travel",
+      "tech": "Use technology",
+      "business": "Start a business",
+      "personal": "Personal growth"
+    },
+    "dailyGoal": {
+      "title": "Daily commitment",
+      "subtitle": "How much time can you spend?",
+      "minutes": "{{count}} minutes"
+    },
+    "instructor": {
+      "title": "Meet Your Instructor",
+      "subtitle": "Your instructor speaks English. The app will help translate.",
+      "greeting": "Hello! I'm excited to help you learn English."
+    },
+    "permissions": {
+      "microphone": {
+        "title": "Microphone Access",
+        "description": "Required to record your pronunciation for feedback"
+      },
+      "notifications": {
+        "title": "Notifications",
+        "description": "Get reminders and updates from your instructor"
+      },
+      "allow": "Allow",
+      "notNow": "Not Now"
+    }
+  },
+  "tabs": {
+    "home": "Home",
+    "learn": "Learn",
+    "gym": "Gym",
+    "chat": "Chat",
+    "profile": "Profile"
+  },
+  "home": {
+    "greeting": {
+      "morning": "Good morning",
+      "afternoon": "Good afternoon",
+      "evening": "Good evening"
+    },
+    "streak": {
+      "title": "Day Streak",
+      "days": "{{count}} days"
+    },
+    "todaysPlan": {
+      "title": "Today's Plan",
+      "start": "Start Today's Plan",
+      "completed": "All done for today!"
+    },
+    "activeMission": {
+      "title": "Active Mission",
+      "dueIn": "Due in {{days}} days",
+      "submit": "Submit"
+    },
+    "instructor": {
+      "title": "Instructor",
+      "newMessage": "New message",
+      "viewChat": "View Chat"
+    },
+    "progress": {
+      "title": "Your Progress This Week",
+      "speaking": "Speaking",
+      "listening": "Listening",
+      "vocabulary": "Vocabulary"
+    }
+  },
+  "learn": {
+    "title": "Learn",
+    "myCourses": "My Courses",
+    "availableCourses": "Available Courses",
+    "sessions": "{{count}} sessions",
+    "continue": "Continue",
+    "start": "Start",
+    "locked": "Complete {{course}} first",
+    "comingSoon": "Coming Soon"
+  },
+  "lesson": {
+    "session": "Session {{current}} of {{total}}",
+    "listenAndRepeat": "Listen and repeat",
+    "yourTurn": "Your turn",
+    "holdToRecord": "Hold to Record",
+    "tapToRecord": "Tap to Record",
+    "recording": "Recording...",
+    "playback": "Play",
+    "slow": "Slow",
+    "tryAgain": "Try Again",
+    "greatJob": "Great job!",
+    "keepPracticing": "Keep practicing!"
+  },
+  "gym": {
+    "title": "Pronunciation Gym",
+    "soundMastery": "Your Sound Mastery",
+    "tapToPractice": "Tap any sound to practice",
+    "todaysDrill": "Today's Drill",
+    "focus": "Focus: {{sound}} sounds",
+    "startDrill": "Start {{minutes}}-min Drill",
+    "practicesModes": "Practice Modes",
+    "minimalPairs": "Minimal Pairs",
+    "shadowing": "Shadowing",
+    "readingAloud": "Reading Aloud",
+    "weeklyExam": "Weekly Exam",
+    "examAvailable": "Test your progress this week",
+    "examDate": "Available: {{day}}"
+  },
+  "phonemes": {
+    "needsWork": "Needs work",
+    "improving": "Improving",
+    "mastered": "Mastered",
+    "consonants": "Consonants",
+    "vowels": "Vowels"
+  },
+  "pronunciation": {
+    "feedback": {
+      "excellent": "Excellent!",
+      "good": "Good job!",
+      "tryAgain": "Let's try again",
+      "tip": "Tip"
+    },
+    "score": "Score: {{score}}%",
+    "accuracy": "Accuracy",
+    "fluency": "Fluency"
+  },
+  "chat": {
+    "title": "Chat",
+    "instructor": "Instructor",
+    "officeHours": "Office Hours",
+    "responseTime": "Response within {{hours}} hours",
+    "bookCall": "Book Call",
+    "online": "Online",
+    "offline": "Offline",
+    "typePlaceholder": "Type a message...",
+    "voiceNote": "Voice note",
+    "sent": "Sent",
+    "delivered": "Delivered",
+    "read": "Read"
+  },
+  "booking": {
+    "title": "Book a Session",
+    "duration": "Duration: {{minutes}} minutes",
+    "selectDate": "Select a date",
+    "availableTimes": "Available times",
+    "noSlots": "No available slots on this day",
+    "notes": "What would you like to discuss?",
+    "notesPlaceholder": "Optional note for instructor",
+    "confirm": "Confirm Booking",
+    "confirmed": "Booking Confirmed!",
+    "joinCall": "Join Call",
+    "cancel": "Cancel Booking",
+    "cancelConfirm": "Are you sure you want to cancel this booking?"
+  },
+  "missions": {
+    "title": "Missions",
+    "active": "Active Mission",
+    "completed": "Completed Missions",
+    "task": "Task",
+    "example": "Example",
+    "due": "Due: {{days}} days remaining",
+    "overdue": "Overdue",
+    "submitEvidence": "Submit Evidence",
+    "submission": {
+      "text": "Text",
+      "audio": "Audio",
+      "screenshot": "Screenshot",
+      "video": "Video"
+    },
+    "status": {
+      "pending": "Pending Review",
+      "approved": "Approved",
+      "needsRevision": "Needs Revision",
+      "rejected": "Try Again"
+    }
+  },
+  "profile": {
+    "title": "Profile",
+    "memberSince": "Member since {{date}}",
+    "stats": {
+      "streak": "Day Streak",
+      "lessons": "Lessons Done",
+      "missions": "Missions Complete"
+    },
+    "progressReport": "Progress Report",
+    "currentLevel": "Current Level",
+    "toNextLevel": "{{percent}}% to {{level}}",
+    "viewFullReport": "View Full Report",
+    "menu": {
+      "downloads": "Downloaded Content",
+      "achievements": "Achievements",
+      "history": "Learning History",
+      "notifications": "Notification Settings",
+      "language": "Language",
+      "help": "Help & FAQ",
+      "privacy": "Privacy Policy",
+      "signOut": "Sign Out"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "account": "Account",
+    "preferences": "Preferences",
+    "notifications": {
+      "title": "Notifications",
+      "enabled": "Enable Notifications",
+      "reminderTime": "Daily Reminder Time"
+    },
+    "audio": {
+      "title": "Audio",
+      "autoPlay": "Auto-play Audio",
+      "soundEffects": "Sound Effects",
+      "playbackSpeed": "Playback Speed"
+    },
+    "offline": {
+      "title": "Offline Mode",
+      "enabled": "Enable Offline Mode",
+      "downloadedContent": "Downloaded Content"
+    },
+    "language": {
+      "title": "Language",
+      "english": "English",
+      "arabic": "Arabic"
+    }
+  },
+  "errors": {
+    "network": "Network error. Please check your connection.",
+    "unknown": "Something went wrong. Please try again.",
+    "sessionExpired": "Your session has expired. Please sign in again.",
+    "recordingFailed": "Recording failed. Please try again.",
+    "uploadFailed": "Upload failed. Please try again."
+  }
+}
