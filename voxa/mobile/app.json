@@ -4,10 +4,8 @@
     "slug": "voxa",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./src/assets/icon.png",
     "userInterfaceStyle": "light",
     "splash": {
-      "image": "./src/assets/splash.png",
       "resizeMode": "contain",
       "backgroundColor": "#0F766E"
     },
@@ -24,7 +22,6 @@
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./src/assets/adaptive-icon.png",
         "backgroundColor": "#0F766E"
       },
       "package": "com.voxa.app",
@@ -34,7 +31,7 @@
       ]
     },
     "web": {
-      "favicon": "./src/assets/favicon.png"
+      "bundler": "metro"
     },
     "plugins": [
       "expo-font",
@@ -50,23 +47,12 @@
         {
           "cameraPermission": "Allow Voxa to access your camera for interview mirror practice."
         }
-      ],
-      [
-        "expo-notifications",
-        {
-          "icon": "./src/assets/notification-icon.png",
-          "color": "#0F766E"
-        }
       ]
     ],
     "extra": {
       "eas": {
         "projectId": "your-project-id"
       }
-    },
-    "locales": {
-      "ar": "./src/i18n/locales/ar.json",
-      "en": "./src/i18n/locales/en.json"
     }
   }
 }
