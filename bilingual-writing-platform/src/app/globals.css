@@ -1,0 +1,258 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap");
+
+@layer base {
+  /* Ivory Paper (light) theme */
+  :root {
+    --bg-primary: #FFFDF7;
+    --bg-secondary: #FFF9E8;
+    --bg-tertiary: #FFF3D1;
+    --text-primary: #1a1a2e;
+    --text-secondary: #4a4a5e;
+    --text-tertiary: #7a7a8e;
+    --border-color: #e8e0d0;
+    --accent: #C9A96E;
+    --accent-hover: #B8944E;
+    --card-bg: #ffffff;
+    --card-shadow: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+    --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.08), 0 2px 4px rgba(0,0,0,0.04);
+    --reader-bg: #FFFDF7;
+    --reader-text: #2a2a3a;
+    --comment-bg: #f8f6f0;
+  }
+
+  /* Midnight Library (dark) theme */
+  .dark {
+    --bg-primary: #10121F;
+    --bg-secondary: #191B2A;
+    --bg-tertiary: #1E2030;
+    --text-primary: #E8E0D0;
+    --text-secondary: #B8A98E;
+    --text-tertiary: #8A7E6A;
+    --border-color: #2A2D3A;
+    --accent: #C9A96E;
+    --accent-hover: #D4B97E;
+    --card-bg: #1E2030;
+    --card-shadow: 0 1px 3px rgba(0,0,0,0.3), 0 1px 2px rgba(0,0,0,0.2);
+    --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.4), 0 2px 4px rgba(0,0,0,0.2);
+    --reader-bg: #141625;
+    --reader-text: #D4C9B5;
+    --comment-bg: #1E2030;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  /* Arabic text rendering */
+  [dir="rtl"] {
+    font-family: "Noto Naskh Arabic", serif;
+  }
+
+  [dir="ltr"] {
+    font-family: "Inter", sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-4 py-2 rounded-lg font-medium
+      transition-all duration-200 ease-in-out
+      focus:outline-none focus:ring-2 focus:ring-offset-2;
+    background-color: var(--accent);
+    color: #1a1a2e;
+  }
+  .btn-primary:hover {
+    background-color: var(--accent-hover);
+    transform: translateY(-1px);
+  }
+  .btn-primary:focus {
+    ring-color: var(--accent);
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-4 py-2 rounded-lg font-medium
+      transition-all duration-200 ease-in-out border
+      focus:outline-none focus:ring-2 focus:ring-offset-2;
+    border-color: var(--border-color);
+    color: var(--text-primary);
+    background-color: transparent;
+  }
+  .btn-secondary:hover {
+    background-color: var(--bg-secondary);
+    transform: translateY(-1px);
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center px-3 py-1.5 rounded-lg font-medium
+      transition-all duration-200 ease-in-out
+      focus:outline-none focus:ring-2 focus:ring-offset-2;
+    color: var(--text-secondary);
+    background-color: transparent;
+  }
+  .btn-ghost:hover {
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+  }
+
+  .card {
+    background-color: var(--card-bg);
+    box-shadow: var(--card-shadow);
+    @apply rounded-xl border transition-all duration-200;
+    border-color: var(--border-color);
+  }
+  .card:hover {
+    box-shadow: var(--card-shadow-hover);
+  }
+
+  .input-field {
+    @apply w-full px-4 py-2.5 rounded-lg border transition-colors duration-200
+      focus:outline-none focus:ring-2;
+    background-color: var(--bg-primary);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+  }
+  .input-field:focus {
+    border-color: var(--accent);
+    --tw-ring-color: var(--accent);
+    --tw-ring-opacity: 0.3;
+  }
+
+  .reader-content {
+    font-size: var(--reader-font-size, 18px);
+    line-height: var(--reader-line-height, 1.85);
+    color: var(--reader-text);
+  }
+
+  .reader-content p {
+    margin-bottom: 1.5em;
+  }
+
+  .reader-content h1,
+  .reader-content h2,
+  .reader-content h3 {
+    margin-top: 2em;
+    margin-bottom: 0.75em;
+    font-weight: 600;
+    color: var(--text-primary);
+  }
+
+  .reader-content blockquote {
+    border-left: 3px solid var(--accent);
+    padding-left: 1em;
+    margin: 1.5em 0;
+    color: var(--text-secondary);
+    font-style: italic;
+  }
+
+  [dir="rtl"] .reader-content blockquote {
+    border-left: none;
+    border-right: 3px solid var(--accent);
+    padding-left: 0;
+    padding-right: 1em;
+  }
+
+  .reader-content hr {
+    border-color: var(--border-color);
+    margin: 2em 0;
+  }
+
+  .reader-content ul,
+  .reader-content ol {
+    padding-left: 1.5em;
+    margin-bottom: 1.5em;
+  }
+
+  [dir="rtl"] .reader-content ul,
+  [dir="rtl"] .reader-content ol {
+    padding-left: 0;
+    padding-right: 1.5em;
+  }
+
+  .reader-content code {
+    background-color: var(--bg-secondary);
+    padding: 0.2em 0.4em;
+    border-radius: 0.25em;
+    font-size: 0.9em;
+  }
+
+  /* Font size variants */
+  .reader-font-small {
+    --reader-font-size: 16px;
+    --reader-line-height: 1.75;
+  }
+  .reader-font-medium {
+    --reader-font-size: 19px;
+    --reader-line-height: 1.85;
+  }
+  .reader-font-large {
+    --reader-font-size: 22px;
+    --reader-line-height: 1.95;
+  }
+
+  /* RTL-specific line height increase */
+  [dir="rtl"] .reader-font-small {
+    --reader-line-height: 1.85;
+  }
+  [dir="rtl"] .reader-font-medium {
+    --reader-line-height: 1.95;
+  }
+  [dir="rtl"] .reader-font-large {
+    --reader-line-height: 2.05;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Custom scrollbar for dark mode */
+.dark ::-webkit-scrollbar {
+  width: 8px;
+}
+.dark ::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: var(--text-tertiary);
+}
+
+/* Selection color */
+::selection {
+  background-color: rgba(201, 169, 110, 0.3);
+}
+
+/* Prevent text selection for copyright notice */
+.no-select {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Print prevention */
+@media print {
+  .reader-content {
+    display: none !important;
+  }
+  body::after {
+    content: "Printing is not supported.";
+    display: block;
+    padding: 2em;
+    font-size: 1.5em;
+    text-align: center;
+  }
+}
